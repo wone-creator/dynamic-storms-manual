@@ -1,0 +1,25 @@
+{
+  "width": 700,
+  "height": 660,
+  "minWidth": 520,
+  "labels": [
+    {
+      "id": "label-01",
+      "x": 8.5494,
+      "y": 5.7576,
+      "width": 14.1703,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-02",
+      "x": 40.112,
+      "y": 84.3939,
+      "width": 13.8668,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    }
+  ]
+}

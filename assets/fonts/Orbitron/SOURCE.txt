@@ -1,0 +1,5 @@
+Orbitron variable font (weights 400-900), Google Fonts distribution.
+https://github.com/google/fonts/tree/main/ofl/orbitron
+Font: Orbitron[wght].ttf
+Upstream: https://github.com/googlefonts/orbitron-vf
+See OFL.txt for copyright and license.

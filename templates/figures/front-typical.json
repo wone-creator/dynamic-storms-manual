@@ -1,0 +1,61 @@
+{
+  "width": 700,
+  "height": 660,
+  "minWidth": 520,
+  "labels": [
+    {
+      "id": "label-01",
+      "x": 88.4533,
+      "y": 5.7576,
+      "width": 14.5494,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-02",
+      "x": 59.3583,
+      "y": 18.4606,
+      "width": 27.7881,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-03",
+      "x": 46.287,
+      "y": 40.9682,
+      "width": 13.6454,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-04",
+      "x": 59.851,
+      "y": 65.1273,
+      "width": 28.7734,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-05",
+      "x": 40.112,
+      "y": 84.3939,
+      "width": 13.8668,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-06",
+      "x": 72.9386,
+      "y": 85.4545,
+      "width": 24.9487,
+      "fontSize": 3.5714,
+      "weight": 400,
+      "rotation": 0
+    }
+  ]
+}

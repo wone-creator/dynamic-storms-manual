@@ -1,0 +1,128 @@
+define X1 1217
+define Z1 883
+define X2 1185
+define Z2 847
+define X3 1249
+define Z3 832
+define TX 0
+define TZ 0
+sub r7 X2 X1
+sub r8 Z2 Z1
+sub r9 X3 X1
+sub r10 Z3 Z1
+mul r11 r7 r10
+mul r15 r8 r9
+sub r11 r11 r15
+abs r15 r11
+blt r15 1 geometry
+sub r12 TX X1
+sub r13 TZ Z1
+mul r14 r12 r10
+mul r15 r13 r9
+sub r14 r14 r15
+div r10 r14 r11
+mul r14 r7 r13
+mul r15 r8 r12
+sub r14 r14 r15
+div r11 r14 r11
+reset:
+move r0 0
+move r1 -1
+move r2 -1
+move r3 -1
+move r12 -1
+move r13 -1
+move r14 -1
+move r15 -1
+s db Setting -1
+poll:
+yield
+add r0 r0 0.5
+move r4 0
+move r5 r1
+move r6 r12
+jal sample
+move r1 r5
+move r12 r6
+move r4 1
+move r5 r2
+move r6 r13
+jal sample
+move r2 r5
+move r13 r6
+move r4 2
+move r5 r3
+move r6 r14
+jal sample
+move r3 r5
+move r14 r6
+add r7 r12 r13
+add r7 r7 r14
+bnez r7 active
+bne r15 0 reset
+ble r9 r0 reset
+j display
+active:
+bne r15 -1 display
+bgt r0 3600 timeout
+bltz r1 display
+bltz r2 display
+bltz r3 display
+max r7 r1 r2
+max r7 r7 r3
+min r8 r1 r2
+min r8 r8 r3
+sub r7 r7 r8
+ble r7 0.5 ambiguous
+sub r7 r2 r1
+mul r7 r7 r10
+sub r8 r3 r1
+mul r8 r8 r11
+add r9 r1 r7
+add r9 r9 r8
+move r15 0
+display:
+move r7 r15
+bnez r15 output
+sub r7 r9 r0
+max r7 r7 0
+ceil r7 r7
+output:
+s db Setting r7
+j poll
+sample:
+bdns dr4 device
+bdnvl dr4 Temperature device
+l r7 dr4 Temperature
+blez r7 device
+bnan r7 device
+l r7 dr4 Mode
+bgt r7 1 invalid
+l r8 dr4 Progress
+bnan r8 device
+bne r15 -1 sampled
+bgez r5 sampled
+blt r8 2 sampled
+move r15 -5
+bne r6 1 sampled
+move r15 -1
+move r5 r0
+sampled:
+move r6 r8
+j ra
+device:
+move r15 -2
+j display
+invalid:
+move r15 -3
+j display
+ambiguous:
+move r15 -6
+j display
+timeout:
+move r15 -7
+j display
+geometry:
+s db Setting -4
+yield
+j geometry

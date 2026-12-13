@@ -1,0 +1,171 @@
+{
+  "sourceVersion": "1.0.0",
+  "proof": "ManualAssets/Proofs/generated/manual-complete-trading-review1/weather-field-manual.html",
+  "proofSha256": "96fd8c508b77f536d8d03c1842a23622d1a07e9865a6615b3a1752fd9ea89771",
+  "bookSha256": "fe38401e0ba5160ac7a5d4f171d6532471fac11e2f8d00a48efca16625528355",
+  "chapters": [
+    [
+      "3",
+      "forecasting",
+      "Forecasting, observation and tracking",
+      23,
+      46
+    ],
+    [
+      "4",
+      "outdoor-work",
+      "Outdoor work and travel",
+      47,
+      59
+    ],
+    [
+      "5",
+      "base-protection",
+      "Base protection, equipment and recovery",
+      60,
+      66
+    ],
+    [
+      "6",
+      "power-trading",
+      "Power and trading",
+      67,
+      73
+    ],
+    [
+      "A",
+      "device-reference",
+      "Device fields, states and units",
+      74,
+      78
+    ],
+    [
+      "B",
+      "equipment-vulnerability",
+      "Equipment vulnerability register",
+      79,
+      83
+    ],
+    [
+      "C",
+      "ic10-examples",
+      "IC10 procedures and examples",
+      84,
+      88
+    ],
+    [
+      "D",
+      "troubleshooting",
+      "Troubleshooting and field reference",
+      89,
+      92
+    ]
+  ],
+  "figures": [
+    {
+      "id": "figure-3-1",
+      "panels": 4,
+      "labels": 0
+    },
+    {
+      "id": "figure-3-2",
+      "panels": 1,
+      "labels": 4
+    },
+    {
+      "id": "figure-3-3",
+      "panels": 1,
+      "labels": 10
+    },
+    {
+      "id": "figure-3-4",
+      "panels": 1,
+      "labels": 6
+    },
+    {
+      "id": "figure-3-5",
+      "panels": 3,
+      "labels": 24
+    },
+    {
+      "id": "figure-3-6",
+      "panels": 1,
+      "labels": 13
+    },
+    {
+      "id": "figure-3-7",
+      "panels": 1,
+      "labels": 9
+    },
+    {
+      "id": "figure-3-8",
+      "panels": 1,
+      "labels": 3
+    },
+    {
+      "id": "figure-3-9",
+      "panels": 1,
+      "labels": 8
+    },
+    {
+      "id": "figure-3-10",
+      "panels": 3,
+      "labels": 0
+    },
+    {
+      "id": "figure-4-1",
+      "panels": 1,
+      "labels": 16
+    },
+    {
+      "id": "figure-4-2",
+      "panels": 1,
+      "labels": 3
+    },
+    {
+      "id": "figure-4-3",
+      "panels": 1,
+      "labels": 2
+    },
+    {
+      "id": "figure-4-4",
+      "panels": 1,
+      "labels": 7
+    },
+    {
+      "id": "figure-4-5",
+      "panels": 1,
+      "labels": 9
+    },
+    {
+      "id": "figure-4-6",
+      "panels": 1,
+      "labels": 13
+    },
+    {
+      "id": "figure-5-1",
+      "panels": 1,
+      "labels": 0
+    },
+    {
+      "id": "figure-5-2",
+      "panels": 1,
+      "labels": 5
+    },
+    {
+      "id": "figure-6-1",
+      "panels": 1,
+      "labels": 2
+    },
+    {
+      "id": "figure-6-2",
+      "panels": 1,
+      "labels": 21
+    },
+    {
+      "id": "figure-6-3",
+      "panels": 1,
+      "labels": 2
+    }
+  ]
+}

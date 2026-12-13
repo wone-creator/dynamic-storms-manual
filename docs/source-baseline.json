@@ -1,0 +1,20 @@
+{
+  "manualVersion": "1.0.0",
+  "chapter": 1,
+  "folios": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "bookSha256": "fe38401e0ba5160ac7a5d4f171d6532471fac11e2f8d00a48efca16625528355",
+  "chapterDraftSha256": "d61982efc4aa8ce872c37c95ea56eaf963cfda23ed988fa2e8eb55501d289d5e",
+  "reconciled": "2026-11-29",
+  "changes": [
+    "Removed editorial-only notes",
+    "Added stable section IDs and semantic callout wrappers",
+    "Linked references to full PDF folios"
+  ],
+  "artwork": "Chapter 1 contains no raster figures. SECURE recap is a live HTML table."
+}

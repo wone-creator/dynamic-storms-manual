@@ -1,0 +1,84 @@
+{
+  "manualVersion": "1.0.0",
+  "chapter": 2,
+  "folios": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "chapterDraftSha256": "bb7449cca7b244b7391ec10a818117dfc23180bf276ddcad495b73e279a097d5",
+  "bookSha256": "fe38401e0ba5160ac7a5d4f171d6532471fac11e2f8d00a48efca16625528355",
+  "reconciled": "2026-11-29",
+  "figures": [
+    {
+      "art": "survey-coordinates",
+      "original": "ManualAssets/Proofs/Figures/generated/survey-coordinates-04.svg",
+      "sourceSvgSha256": "fcd43bd2e3381afaa73585a1865a323264396325e3d7c6d65b7ec220beaa1a07",
+      "webGeometrySha256": "7b29c48e2d643d18e0d00d219b59684fe23a863cfd607c947e9339927a18aef3"
+    },
+    {
+      "art": "front-typical",
+      "original": "ManualAssets/Proofs/Figures/generated/front-anatomy-mockup-10.svg",
+      "sourceSvgSha256": "396559f1e947ff7c684d35b17895001dbb6ec293caadb283eec4ddafa4c973de",
+      "webGeometrySha256": "1090fd9b5544dfdebc743adc26e55257ea44a589cac11902a2aaf6a0f5f5039c"
+    },
+    {
+      "art": "front-surge",
+      "original": "ManualAssets/Proofs/Figures/generated/front-anatomy-mockup-10.svg",
+      "sourceSvgSha256": "396559f1e947ff7c684d35b17895001dbb6ec293caadb283eec4ddafa4c973de",
+      "webGeometrySha256": "390d67e7a06b031a0155da80b0125ec44b52189ab5e212b56d66b8fd2cd9a424"
+    },
+    {
+      "art": "front-lull",
+      "original": "ManualAssets/Proofs/Figures/generated/front-anatomy-mockup-10.svg",
+      "sourceSvgSha256": "396559f1e947ff7c684d35b17895001dbb6ec293caadb283eec4ddafa4c973de",
+      "webGeometrySha256": "93fd11c1e9a671aa080a8331adfe7c42fb26d20212ff86aba645dd51364ffbae"
+    },
+    {
+      "art": "front-haze",
+      "original": "ManualAssets/Proofs/Figures/generated/front-anatomy-mockup-10.svg",
+      "sourceSvgSha256": "396559f1e947ff7c684d35b17895001dbb6ec293caadb283eec4ddafa4c973de",
+      "webGeometrySha256": "b05d73f4554c1c0abac442dba061e894816d5edc2741406e96dcdc47b4e95193"
+    },
+    {
+      "art": "temperature-mars",
+      "original": "ManualAssets/Proofs/generated/temperature-mars-review3/mars-daily.svg",
+      "sourceSvgSha256": "304c0a1495d4d9166c726418d9fa06521ddf00cf1929b368f19621076e051613",
+      "webGeometrySha256": "1e83487d6c868ab2b353f946326e99997ef1a37cae26c038e7f5cc02370595f4"
+    },
+    {
+      "art": "temperature-europa",
+      "original": "ManualAssets/Proofs/generated/temperature-europa-review3/europa-daily.svg",
+      "sourceSvgSha256": "2622db8a049522f023b017e441350e0a114f26b92c64db7b62841c524d54f5e0",
+      "webGeometrySha256": "df26f2ef0f8936a85271a93b9dfcf779bfe8030a9df923ad345485bf0140e7ba"
+    },
+    {
+      "art": "temperature-vulcan",
+      "original": "ManualAssets/Proofs/generated/temperature-vulcan-review1/vulcan-daily.svg",
+      "sourceSvgSha256": "0cb3eaca6308f2355075ac9d62c7460ed8c02ad046949d9e7e3f84c7a325d04d",
+      "webGeometrySha256": "33c5fade3879875e1c7ac701485f577384eff68c633a2d4a066dcd98931c9e12"
+    },
+    {
+      "art": "temperature-venus",
+      "original": "ManualAssets/Proofs/generated/temperature-venus-review1/venus-daily.svg",
+      "sourceSvgSha256": "5656ed076282fe4b56f36be9dad6e9f500609e51635f6fb82acaa96590c4e81a",
+      "webGeometrySha256": "de8a37116691d20e3e78f9c889946c56b9805a9bd9401053b9e14f5c6c354d35"
+    }
+  ],
+  "changes": [
+    "Omitted editorial notes; added stable anchors, semantic warnings and links.",
+    "Included four temperature charts and their captions from release folios 18–19, absent from prose draft.",
+    "Retained vector geometry; extracted text into locale-owned HTML labels for browser translation.",
+    "Protected SECURE mnemonic letters, coordinates, chart readings and units.",
+    "Lowercased coordinate variables to match released prose."
+  ]
+}

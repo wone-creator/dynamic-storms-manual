@@ -1,0 +1,81 @@
+define AlertTicks 10
+move r4 0
+move r5 0
+start:
+move r2 -1
+move r3 1
+bdns d0 output
+l r0 d0 Temperature
+blez r0 output
+l r0 d0 Mode
+l r1 d0 Progress
+move r2 2
+move r3 0
+beq r0 0 output
+beq r0 3 haze
+beq r0 4 solar
+bne r0 1 invalid
+blt r1 1 invalid
+bgt r1 3 invalid
+move r3 1
+move r2 5
+beq r1 1 output
+move r2 4
+beq r1 2 output
+move r2 10
+j output
+haze:
+move r2 0
+j output
+solar:
+move r2 11
+j output
+invalid:
+move r2 -1
+move r3 1
+output:
+s db Setting r2
+bdns d1 alarm
+bltz r2 lightoff
+s d1 Color r2
+s d1 On 1
+j alarm
+lightoff:
+s d1 On 0
+alarm:
+move r6 r3
+bltz r2 faultlevel
+bne r2 4 surgelevel
+move r6 2
+surgelevel:
+bne r2 10 alert
+move r6 3
+j alert
+faultlevel:
+move r6 4
+alert:
+bne r4 4 compare
+beq r6 4 compare
+move r4 0
+compare:
+bgt r6 r4 trigger
+j countdown
+trigger:
+move r5 AlertTicks
+countdown:
+move r4 r6
+beq r6 0 quiet
+move r3 0
+blez r5 writealarm
+move r3 1
+sub r5 r5 1
+j writealarm
+quiet:
+move r5 0
+move r3 0
+writealarm:
+bdns d2 wait
+s d2 On r3
+wait:
+yield
+j start

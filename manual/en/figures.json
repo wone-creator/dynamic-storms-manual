@@ -1,0 +1,731 @@
+{
+  "survey-coordinates": {
+    "title": "Figure 2.1. Survey coordinates",
+    "caption": "Axes and cardinal directions of the surveyed area. Illustrative terrain; not to scale.",
+    "panels": [
+      {
+        "art": "survey-coordinates",
+        "labels": {
+          "label-01": "Northwest",
+          "label-02": "[[=(+x, −z)]]",
+          "label-03": "Northeast",
+          "label-04": "[[=(−x, −z)]]",
+          "label-05": "Southwest",
+          "label-06": "[[=(+x, +z)]]",
+          "label-07": "Southeast",
+          "label-08": "[[=(−x, +z)]]",
+          "label-09": "Outside surveyed area",
+          "label-10": "North",
+          "label-11": "[[=−z]]",
+          "label-12": "South",
+          "label-13": "[[=+z]]",
+          "label-14": "West",
+          "label-15": "[[=+x]]",
+          "label-16": "East",
+          "label-17": "[[=−x]]",
+          "label-18": "[[=z]] axis",
+          "label-19": "[[=x]] axis",
+          "label-20": "Survey center",
+          "label-21": "[[=(x, z) = (0, 0)]]"
+        }
+      }
+    ]
+  },
+  "front-anatomy": {
+    "title": "Figure 2.2. Weather in plan view",
+    "caption": "Four separate examples over the same terrain and base: typical front (A), surge (B), lull (C) and haze (D). Boundaries are simplified and not to scale.",
+    "panels": [
+      {
+        "art": "front-typical",
+        "labels": {
+          "label-01": "Clear",
+          "label-02": "Trailing edge",
+          "label-03": "Core",
+          "label-04": "Leading edge",
+          "label-05": "Base",
+          "label-06": "Front travel"
+        },
+        "title": "[[=A]] — Typical front",
+        "description": "Leading edge, core and trailing edge"
+      },
+      {
+        "art": "front-surge",
+        "labels": {
+          "label-01": "Clear",
+          "label-02": "Trailing edge",
+          "label-03": "Core",
+          "label-04": "Surge",
+          "label-05": "Core",
+          "label-06": "Leading edge",
+          "label-07": "Base",
+          "label-08": "Front travel"
+        },
+        "title": "[[=B]] — Front with surge",
+        "description": "An intensified band within the core"
+      },
+      {
+        "art": "front-lull",
+        "labels": {
+          "label-01": "Clear",
+          "label-02": "Trailing edge",
+          "label-03": "Core",
+          "label-04": "Lull",
+          "label-05": "Core",
+          "label-06": "Leading edge",
+          "label-07": "Base",
+          "label-08": "Front travel"
+        },
+        "title": "[[=C]] — Front with lull",
+        "description": "A band of reduced conditions within the core"
+      },
+      {
+        "art": "front-haze",
+        "labels": {
+          "label-01": "Haze",
+          "label-02": "Base"
+        },
+        "title": "[[=D]] — Haze",
+        "description": "Low visibility without storm wind"
+      }
+    ],
+    "columns": 2
+  },
+  "temperature-mars": {
+    "title": "Figure 2.3. Mars: daily temperature",
+    "caption": "Storms cool the day and warm the night.",
+    "panels": [
+      {
+        "art": "temperature-mars",
+        "labels": {
+          "label-01": "[[=00:00]]",
+          "label-02": "[[=04:00]]",
+          "label-03": "[[=08:00]]",
+          "label-04": "[[=12:00]]",
+          "label-05": "[[=16:00]]",
+          "label-06": "[[=20:00]]",
+          "label-07": "[[=24:00]]",
+          "label-08": "[[=−60]]",
+          "label-09": "[[=−40]]",
+          "label-10": "[[=−20]]",
+          "label-11": "[[=0]]",
+          "label-14": "Time of day",
+          "label-15": "Outside temperature ([[=°C]])",
+          "label-16": "Sunrise",
+          "label-17": "Sunset",
+          "label-18": "Storm begins affecting\nsurveyed area"
+        },
+        "legend": [
+          {
+            "text": "Clear-weather reference",
+            "dashed": false
+          },
+          {
+            "text": "Typical storm (modeled)",
+            "dashed": true
+          }
+        ]
+      }
+    ]
+  },
+  "temperature-europa": {
+    "title": "Figure 2.4. Europa: daily temperature",
+    "caption": "Storms bring colder conditions during both day and night.",
+    "panels": [
+      {
+        "art": "temperature-europa",
+        "labels": {
+          "label-01": "[[=00:00]]",
+          "label-02": "[[=04:00]]",
+          "label-03": "[[=08:00]]",
+          "label-04": "[[=12:00]]",
+          "label-05": "[[=16:00]]",
+          "label-06": "[[=20:00]]",
+          "label-07": "[[=24:00]]",
+          "label-08": "[[=−180]]",
+          "label-09": "[[=−170]]",
+          "label-10": "[[=−160]]",
+          "label-11": "[[=−150]]",
+          "label-12": "[[=−140]]",
+          "label-15": "Time of day",
+          "label-16": "Outside temperature ([[=°C]])",
+          "label-17": "Sunrise",
+          "label-18": "Sunset",
+          "label-19": "Storm begins affecting\nsurveyed area"
+        },
+        "legend": [
+          {
+            "text": "Clear-weather reference",
+            "dashed": false
+          },
+          {
+            "text": "Typical storm (modeled)",
+            "dashed": true
+          }
+        ]
+      }
+    ]
+  },
+  "temperature-vulcan": {
+    "title": "Figure 2.5. Vulcan: daily temperature",
+    "caption": "Ash storms cool the day and warm the night.",
+    "panels": [
+      {
+        "art": "temperature-vulcan",
+        "labels": {
+          "label-01": "[[=00:00]]",
+          "label-02": "[[=04:00]]",
+          "label-03": "[[=08:00]]",
+          "label-04": "[[=12:00]]",
+          "label-05": "[[=16:00]]",
+          "label-06": "[[=20:00]]",
+          "label-07": "[[=24:00]]",
+          "label-08": "[[=−100]]",
+          "label-09": "[[=0]]",
+          "label-10": "[[=100]]",
+          "label-11": "[[=200]]",
+          "label-12": "[[=300]]",
+          "label-13": "[[=400]]",
+          "label-14": "[[=500]]",
+          "label-15": "[[=600]]",
+          "label-16": "[[=700]]",
+          "label-19": "Time of day",
+          "label-20": "Outside temperature ([[=°C]])",
+          "label-21": "Sunrise",
+          "label-22": "Sunset",
+          "label-23": "Storm begins affecting\nsurveyed area"
+        },
+        "legend": [
+          {
+            "text": "Clear-weather reference",
+            "dashed": false
+          },
+          {
+            "text": "Typical storm (modeled)",
+            "dashed": true
+          }
+        ]
+      }
+    ]
+  },
+  "temperature-venus": {
+    "title": "Figure 2.6. Venus: daily temperature",
+    "caption": "Clear temperature is nearly constant through the sampled day.",
+    "panels": [
+      {
+        "art": "temperature-venus",
+        "labels": {
+          "label-01": "[[=00:00]]",
+          "label-02": "[[=04:00]]",
+          "label-03": "[[=08:00]]",
+          "label-04": "[[=12:00]]",
+          "label-05": "[[=16:00]]",
+          "label-06": "[[=20:00]]",
+          "label-07": "[[=24:00]]",
+          "label-08": "[[=340]]",
+          "label-09": "[[=380]]",
+          "label-10": "[[=420]]",
+          "label-11": "[[=460]]",
+          "label-14": "Time of day",
+          "label-15": "Outside temperature ([[=°C]])",
+          "label-16": "Sunrise",
+          "label-17": "Sunset",
+          "label-18": "Storm begins affecting\nsurveyed area"
+        },
+        "legend": [
+          {
+            "text": "Clear-weather reference",
+            "dashed": false
+          },
+          {
+            "text": "Typical storm (modeled)",
+            "dashed": true
+          }
+        ]
+      }
+    ],
+    "note": "Each graph shows one seasonal reference on a 24-hour local day aligned to solar noon. The example storm begins at [[=08:00]] and continues to the end of the day."
+  },
+  "figure-3-1": {
+    "title": "Figure 3.1. Visual signs of fronts on four worlds",
+    "caption": "Captured by previous unmanned rover missions. Appearance varies with terrain, light and atmosphere.",
+    "panels": [
+      {
+        "art": "figure-3-1-0",
+        "labels": {},
+        "title": "A — Mars",
+        "description": "A dense brown dust curtain covers distant terrain."
+      },
+      {
+        "art": "figure-3-1-1",
+        "labels": {},
+        "title": "B — Europa",
+        "description": "A pale gray curtain softens distant ridges below Jupiter."
+      },
+      {
+        "art": "figure-3-1-2",
+        "labels": {},
+        "title": "C — Vulcan",
+        "description": "A reddish-gray ash curtain hides distant slopes. Lava glows in the foreground."
+      },
+      {
+        "art": "figure-3-1-3",
+        "labels": {},
+        "title": "D — Venus",
+        "description": "The curtain blends into the surrounding haze and has no clear edge."
+      }
+    ],
+    "columns": 2
+  },
+  "figure-3-2": {
+    "title": "Figure 3.2. The Weather Station",
+    "caption": "Exterior view. Not to scale.",
+    "panels": [
+      {
+        "art": "figure-3-2-0",
+        "labels": {
+          "label-0": "Atmospheric sensors",
+          "label-1": "Wind gauge",
+          "label-2": "Temperature sensors",
+          "label-3": "Status light"
+        }
+      }
+    ]
+  },
+  "figure-3-3": {
+    "title": "Figure 3.3. Observation coverage around a base",
+    "caption": "WS 1 reports the front before it reaches the base. The other stations are clear. Example positions only.",
+    "panels": [
+      {
+        "art": "figure-3-3-0",
+        "labels": {
+          "label-0": "Core",
+          "label-1": "Leading",
+          "label-2": "edge",
+          "label-3": "[[=WS 1]]",
+          "label-4": "[[=WS 2]]",
+          "label-5": "[[=WS 3]]",
+          "label-6": "[[=WS 4]]",
+          "label-7": "Base",
+          "label-8": "Outside surveyed area",
+          "label-9": "North"
+        }
+      }
+    ]
+  },
+  "figure-3-4": {
+    "title": "Figure 3.4. Weather communications equipment",
+    "caption": "The RX receives station readings; the TX antenna turns at the mast adjuster. TX sockets: power at the front center, data at the rear center. A Stationeer is shown for scale.",
+    "panels": [
+      {
+        "art": "figure-3-4-0",
+        "labels": {
+          "label-0": "Receiving\nantenna",
+          "label-1": "Transmitting\nantenna",
+          "label-2": "Control\npanel",
+          "label-3": "Antenna\nadjuster",
+          "label-4": "[[=Weather Data Receiver]]",
+          "label-5": "[[=Weather Data Transmitter]]"
+        }
+      }
+    ]
+  },
+  "figure-3-5": {
+    "title": "Figure 3.5. From early warning to an arrival estimate",
+    "caption": "A front advances toward the base over the same terrain and stations. An estimate is available only after all three core crossings.",
+    "panels": [
+      {
+        "art": "figure-3-5-0",
+        "labels": {
+          "label-0": "Core",
+          "label-1": "Leading edge",
+          "label-2": "Clear",
+          "label-3": "Front travel",
+          "label-4": "[[=WS 1]]",
+          "label-5": "[[=WS 2]]",
+          "label-6": "[[=WS 3]]",
+          "label-7": "Base"
+        },
+        "title": "A — Early warning",
+        "description": "WS 1 reports the leading edge. The report or alarm gives warning without an arrival calculation."
+      },
+      {
+        "art": "figure-3-5-1",
+        "labels": {
+          "label-0": "Core",
+          "label-1": "Leading edge",
+          "label-2": "Clear",
+          "label-3": "Front travel",
+          "label-4": "[[=WS 1]]",
+          "label-5": "[[=WS 2]]",
+          "label-6": "[[=WS 3]]",
+          "label-7": "Base"
+        },
+        "title": "B — Tracking the approach",
+        "description": "WS 1 is in the core, WS 2 is in the leading edge and WS 3 is clear. The network is still recording crossings."
+      },
+      {
+        "art": "figure-3-5-2",
+        "labels": {
+          "label-0": "Core",
+          "label-1": "Leading edge",
+          "label-2": "Clear",
+          "label-3": "Front travel",
+          "label-4": "[[=WS 1]]",
+          "label-5": "[[=WS 2]]",
+          "label-6": "[[=WS 3]]",
+          "label-7": "Base"
+        },
+        "title": "C — Arrival estimate",
+        "description": "All three stations are in the core. The recorded crossings now support an estimate of core arrival at the base."
+      }
+    ],
+    "note": "Status-colored circle: Weather Station (WS). Blue square: base.",
+    "columns": 3
+  },
+  "figure-3-6": {
+    "title": "Figure 3.6. Local cables and the weather radio link",
+    "caption": "Solid red lines are local data cables. The dashed blue line is the radio link between TX and RX. The RX connects to the base data network. Positions match Figure 3.5C; cable routes are schematic, not measured.",
+    "panels": [
+      {
+        "art": "figure-3-6-0",
+        "labels": {
+          "label-0": "Core",
+          "label-1": "Leading edge",
+          "label-2": "Clear",
+          "label-3": "[[=WS 1]]",
+          "label-4": "[[=WS 2]]",
+          "label-5": "[[=WS 3]]",
+          "label-6": "Base",
+          "label-7": "[[=TX]]",
+          "label-8": "[[=RX]]",
+          "label-9": "Front travel",
+          "label-10": "Local data cable",
+          "label-11": "Radio link"
+        }
+      }
+    ],
+    "note": "Circles: WS in the core. Triangles: TX / RX. Square: base."
+  },
+  "figure-3-7": {
+    "title": "Figure 3.7. Estimating core arrival from three stations",
+    "caption": "The three stations form the observation triangle. Lines t1, t2 and t3 show the core boundary at each recorded crossing. The dashed line marks projected core arrival at the base at time t-base. The model assumes a roughly straight boundary that moves at constant speed.",
+    "panels": [
+      {
+        "art": "figure-3-7-0",
+        "labels": {
+          "label-0": "[[=t1]]",
+          "label-1": "[[=t2]]",
+          "label-2": "[[=t3]]",
+          "label-3": "[[=t-base]]",
+          "label-4": "[[=WS 1]]",
+          "label-5": "[[=WS 2]]",
+          "label-6": "[[=WS 3]]",
+          "label-7": "Base",
+          "label-8": "Front travel"
+        }
+      }
+    ]
+  },
+  "figure-3-8": {
+    "title": "Figure 3.8. Rocket Weather Scanner Head",
+    "caption": "Exterior view. Not to scale.",
+    "panels": [
+      {
+        "art": "figure-3-8-0",
+        "labels": {
+          "label-0": "Camera array",
+          "label-1": "Radome",
+          "label-2": "Communication link"
+        }
+      }
+    ]
+  },
+  "figure-3-9": {
+    "title": "Figure 3.9. Reading the weather map",
+    "caption": "An example category 5 front with a surge. Storm spacing is compressed; not to scale.",
+    "panels": [
+      {
+        "art": "figure-3-9-0",
+        "labels": {
+          "label-0": "MAP",
+          "label-1": "STORM INTENSITY",
+          "label-2": "Lower",
+          "label-3": "Higher",
+          "label-4": "Leading edge",
+          "label-5": "Core",
+          "label-6": "Surge",
+          "label-7": "Front travel"
+        }
+      }
+    ]
+  },
+  "figure-3-10": {
+    "title": "Figure 3.10. Terrain coverage and the weather overlay",
+    "caption": "The weather cells are identical in each panel; only terrain coverage changes. Illustrative terrain.",
+    "panels": [
+      {
+        "art": "figure-3-10-0",
+        "labels": {},
+        "title": "A — No terrain scan",
+        "description": "No terrain detail is available."
+      },
+      {
+        "art": "figure-3-10-1",
+        "labels": {},
+        "title": "B — Partial terrain scan",
+        "description": "Black squares are unscanned terrain."
+      },
+      {
+        "art": "figure-3-10-2",
+        "labels": {},
+        "title": "C — Full terrain scan",
+        "description": "Grayscale relief fills the terrain layer."
+      }
+    ],
+    "columns": 3
+  },
+  "figure-4-1": {
+    "title": "Figure 4.1. Develop the route in stages",
+    "caption": "Follow the valley between steep slopes. Commission and stock each shelter before extending the route to the next stop. Stage distances follow the winding route. Terrain and locations are illustrative.",
+    "panels": [
+      {
+        "art": "figure-4-1-0",
+        "labels": {
+          "label-0": "Base",
+          "label-1": "Shelter 1",
+          "label-2": "Shelter 2",
+          "label-3": "Mining outpost",
+          "label-4": "Stage 1",
+          "label-5": "~500 m along route",
+          "label-6": "Stage 2",
+          "label-7": "~500 m along route",
+          "label-8": "Stage 3",
+          "label-9": "~500 m along route",
+          "label-10": "N",
+          "label-11": "[[=250 m]]",
+          "label-12": "Base",
+          "label-13": "Supplied stop",
+          "label-14": "Route: about 1.5 km each way"
+        }
+      }
+    ],
+    "note": "Map area: 1.5 km × 1.5 km. Illustrative terrain and locations."
+  },
+  "figure-4-2": {
+    "title": "Figure 4.2. Three suit types",
+    "caption": "From left to right: basic suit, Hardsuit and HARM suit.",
+    "panels": [
+      {
+        "art": "figure-4-2-0",
+        "labels": {
+          "label-0": "Basic suit",
+          "label-1": "Hardsuit",
+          "label-2": "HARM suit"
+        }
+      }
+    ]
+  },
+  "figure-4-3": {
+    "title": "Figure 4.3. Rover",
+    "caption": "Use the cargo capacity to carry reserves and equipment for the next shelter.",
+    "panels": [
+      {
+        "art": "figure-4-3-0",
+        "labels": {
+          "label-0": "Battery slots",
+          "label-1": "Cargo attachment"
+        }
+      }
+    ]
+  },
+  "figure-4-4": {
+    "title": "Figure 4.4. Fixed and portable beacons",
+    "caption": "The Standard Beacon has a capped light housing. The Weather Beacon adds an upward-facing projector. The smaller Tracking Beacon is portable and battery powered.",
+    "panels": [
+      {
+        "art": "figure-4-4-0",
+        "labels": {
+          "label-0": "Standard Beacon",
+          "label-1": "Light",
+          "label-2": "Weather Beacon",
+          "label-3": "Light",
+          "label-4": "Beam light",
+          "label-5": "Tracking Beacon",
+          "label-6": "Light"
+        }
+      }
+    ]
+  },
+  "figure-4-5": {
+    "title": "Figure 4.5. Beacon information on Cartridge (Tracker)",
+    "caption": "The inverted triangle identifies a Standard Beacon or a portable Tracking Beacon.",
+    "panels": [
+      {
+        "art": "figure-4-5-0",
+        "labels": {
+          "label-0": "TRACKER / SELECTED BEACON",
+          "label-1": "Shelter 1",
+          "label-2": "[[=240 m]]",
+          "label-3": "Type",
+          "label-4": "Name",
+          "label-5": "Distance",
+          "label-6": "Reception",
+          "label-7": "Main base",
+          "label-8": "[[=820 m]]"
+        }
+      }
+    ]
+  },
+  "figure-4-6": {
+    "title": "Figure 4.6. When the way home closes",
+    "caption": "The Stationeer is at the mining outpost. The advancing front has cut off the base and Shelter 1. Shelter 2 and the outpost are still ahead of it.",
+    "panels": [
+      {
+        "art": "figure-4-6-0",
+        "labels": {
+          "label-0": "Base",
+          "label-1": "Shelter 1",
+          "label-2": "Shelter 2",
+          "label-3": "Mining outpost",
+          "label-4": "N",
+          "label-5": "Storm-covered route",
+          "label-6": "Front travel",
+          "label-7": "Leading edge",
+          "label-8": "[[=250 m]]",
+          "label-9": "Base",
+          "label-10": "Supplied stop",
+          "label-11": "The base and Shelter 1 are cut off."
+        }
+      }
+    ],
+    "note": "Shelter 2 and the mining outpost are still ahead of the front."
+  },
+  "figure-5-1": {
+    "title": "Figure 5.1. A planetary shelter",
+    "caption": "An enclosed base provides shelter while its stored supplies and life support sustain the Stationeer.",
+    "panels": [
+      {
+        "art": "figure-5-1-0",
+        "labels": {}
+      }
+    ]
+  },
+  "figure-5-2": {
+    "title": "Figure 5.2. Window types",
+    "caption": "The closed shutter is cut away to show the glass behind it. Glazing patterns distinguish the types schematically; not to scale.",
+    "panels": [
+      {
+        "art": "figure-5-2-0",
+        "labels": {
+          "label-0": "Ordinary glass",
+          "label-1": "Shutter",
+          "label-2": "Glass",
+          "label-3": "Reinforced window",
+          "label-4": "Stellite glass"
+        }
+      }
+    ]
+  },
+  "figure-6-1": {
+    "title": "Figure 6.1. Wind turbines",
+    "caption": "Large turbine and small upright turbine, shown at the same scale.",
+    "panels": [
+      {
+        "art": "figure-6-1-0",
+        "labels": {
+          "label-0": "Large turbine",
+          "label-1": "Small upright turbine"
+        }
+      }
+    ]
+  },
+  "figure-6-2": {
+    "title": "Figure 6.2. Power output and wind speed",
+    "caption": "Europa reference curves on the same power scale: 1 kW maximum for the small turbine and 10 kW for the large turbine. Hatched regions show wind speeds that cause damage.",
+    "panels": [
+      {
+        "art": "figure-6-2-0",
+        "labels": {
+          "label-0": "Power output (kW)",
+          "label-1": "[[=0]]",
+          "label-2": "[[=1]]",
+          "label-3": "[[=2]]",
+          "label-4": "[[=4]]",
+          "label-5": "[[=6]]",
+          "label-6": "[[=8]]",
+          "label-7": "[[=10]]",
+          "label-8": "[[=0]]",
+          "label-9": "[[=3]]",
+          "label-10": "[[=10]]",
+          "label-11": "[[=15]]",
+          "label-12": "[[=20]]",
+          "label-13": "[[=30]]",
+          "label-14": "[[=33]]",
+          "label-15": "[[=38]]",
+          "label-16": "Local wind speed on Europa (m/s)",
+          "label-17": "Large: 10 kW maximum",
+          "label-18": "Small: 1 kW maximum",
+          "label-19": "Large damage: above 30",
+          "label-20": "Small damage: above 33"
+        }
+      }
+    ]
+  },
+  "figure-6-3": {
+    "title": "Figure 6.3. Solar panels",
+    "caption": "Ordinary and reinforced tracking panels. Other panel configurations are available. Views scaled separately.",
+    "panels": [
+      {
+        "art": "figure-6-3-0",
+        "labels": {
+          "label-0": "Ordinary panel",
+          "label-1": "Reinforced panel"
+        }
+      }
+    ]
+  },
+  "transmitter-panel": {
+    "title": "Transmitter front panel",
+    "caption": "Simplified view.",
+    "panels": [
+      {
+        "art": "transmitter-panel",
+        "labels": {
+          "label-0": "[[=CH]]",
+          "label-1": "[[=1]]",
+          "label-2": "[[=TX]]",
+          "label-3": "[[=SIGNAL]]",
+          "label-4": "TX status light",
+          "label-5": "Front panel",
+          "label-6": "Simplified view",
+          "label-7": "Power switch"
+        }
+      }
+    ]
+  },
+  "receiver-panel": {
+    "title": "Receiver front panel",
+    "caption": "Simplified view.",
+    "panels": [
+      {
+        "art": "receiver-panel",
+        "labels": {
+          "label-0": "[[=CH]]",
+          "label-1": "[[=1]]",
+          "label-2": "[[=TX1]]",
+          "label-3": "[[=TX2]]",
+          "label-4": "[[=TX3]]",
+          "label-5": "[[=TX4]]",
+          "label-6": "[[=TX5]]",
+          "label-7": "[[=TX6]]",
+          "label-8": "RX input lights",
+          "label-9": "One light for",
+          "label-10": "each TX input",
+          "label-11": "Front panel",
+          "label-12": "Simplified view",
+          "label-13": "Power switch"
+        }
+      }
+    ]
+  }
+}

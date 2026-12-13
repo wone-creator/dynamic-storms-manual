@@ -1,0 +1,23 @@
+{
+  "name": "dynamic-storms-manual",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node --test tests/*.test.mjs",
+    "preview": "node tools/serve.mjs",
+    "verify:browser": "node tools/review-browser.mjs",
+    "verify:full": "node tools/review-full-manual.mjs",
+    "check:links": "node tools/check-external-links.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "15.0.3"
+  },
+  "devDependencies": {
+    "wawoff2": "2.0.1"
+  }
+}

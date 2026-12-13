@@ -1,0 +1,17 @@
+[
+  {
+    "file": "ManualLocalWeather.ic10",
+    "sha256": "a0b86734febff013b6452312a53fa33cabe60c023136ccb508a2178f6a91ffc9",
+    "lines": 81
+  },
+  {
+    "file": "ManualForecastWarning.ic10",
+    "sha256": "6b6524ddb7db583a6e535f2908bd7a6ca1700e7fadaf7fc3dc7556da780abb93",
+    "lines": 31
+  },
+  {
+    "file": "WeatherFrontArrivalWeatherComms.ic10",
+    "sha256": "e1118bbc782e24b7152083bd0df7e015fd61ab2b29bfd56f9894ff5de38f430a",
+    "lines": 128
+  }
+]

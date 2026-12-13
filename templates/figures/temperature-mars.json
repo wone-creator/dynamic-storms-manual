@@ -1,0 +1,151 @@
+{
+  "width": 1100,
+  "height": 510,
+  "minWidth": 720,
+  "labels": [
+    {
+      "id": "label-01",
+      "x": 7.7273,
+      "y": 87.5,
+      "width": 7,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-02",
+      "x": 22.7273,
+      "y": 87.5,
+      "width": 7,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-03",
+      "x": 37.7273,
+      "y": 87.5,
+      "width": 7,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-04",
+      "x": 52.7273,
+      "y": 87.5,
+      "width": 7,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-05",
+      "x": 67.7273,
+      "y": 87.5,
+      "width": 7,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-06",
+      "x": 82.7273,
+      "y": 87.5,
+      "width": 7,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-07",
+      "x": 96.5,
+      "y": 87.5,
+      "width": 7,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-08",
+      "x": 5.9541,
+      "y": 82.2745,
+      "width": 4.4,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-09",
+      "x": 5.9357,
+      "y": 64.4961,
+      "width": 4.4,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-10",
+      "x": 5.9861,
+      "y": 46.7196,
+      "width": 4.4,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-11",
+      "x": 6.8866,
+      "y": 28.9412,
+      "width": 4.4,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-14",
+      "x": 52.7417,
+      "y": 96,
+      "width": 30,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-15",
+      "x": 2,
+      "y": 49.0196,
+      "width": 40,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": -90
+    },
+    {
+      "id": "label-16",
+      "x": 30.1132,
+      "y": 78.7,
+      "width": 16,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-17",
+      "x": 75.4194,
+      "y": 78.7,
+      "width": 16,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    },
+    {
+      "id": "label-18",
+      "x": 53,
+      "y": 8.5,
+      "width": 29,
+      "fontSize": 1.8,
+      "weight": 400,
+      "rotation": 0
+    }
+  ]
+}
