@@ -121,9 +121,9 @@ test('The complete edition preserves tables, figures and web references across a
     for (const [,id] of rendered.html.matchAll(/url\(#([^)]+)\)/g)) assert(ids.includes(id), `${file}: dangling SVG paint ${id}`);
     assert.doesNotMatch(rendered.html, /url\([^)]*&quot;/);
   }
-  assert.equal(figureCount, 29); // 27 numbered figures and two front-panel diagrams.
+  assert.equal(figureCount, 31); // 28 numbered figures, two front panels and the timing strip.
   const appendix = await fs.readFile(path.join(root, 'manual/en/appendix-a-device-reference.md'), 'utf8');
-  assert.match(appendix, /upright turbine has separate power and data ports/);
+  assert.match(appendix, /Both turbine sizes have separate power and data ports/);
 });
 
 test('SVG paint servers and linked resources are scoped, including serialized quotes', () => {
@@ -154,11 +154,27 @@ test('Review symbols, captions and image delivery survive the complete build', a
     assert.doesNotMatch(await fs.readFile(path.join(root,'dist/en',file),'utf8'),/\*\*/,file);
 });
 
+test('Chapter 6 keeps surface inspections and microwave guidance in reading order', async () => {
+  const page = await fs.readFile(path.join(root, 'dist/en/power-trading.html'), 'utf8');
+  let cursor = 0;
+  for (const marker of [
+    'id="figure-6-2"', 'id="turbine-timing"', 'id="figure-6-3"',
+    'After the storm, inspect exposed panels.', 'id="solar-power-in-low-orbit"',
+    'id="6-3-backup-generation"', 'id="cables-and-pylons"', 'id="microwave-pylons"',
+    'id="figure-6-4"', 'id="wireless-power"', 'id="6-5-reserve-capacity-and-continuity"',
+    'If you rely on microwave power, check surface batteries separately.'
+  ]) {
+    const index = page.indexOf(marker, cursor);
+    assert.ok(index >= 0, `Missing or out of order: ${marker}`);
+    cursor = index + marker.length;
+  }
+});
 test('IC10 downloads match the approved baseline and the displayed listings', async () => {
   const baseline = JSON.parse(await fs.readFile(path.join(root, 'docs/ic10-baseline.json'), 'utf8'));
   const source = await fs.readFile(path.join(root, 'manual/en/appendix-c-ic10-examples.md'), 'utf8');
   const listings = [...source.matchAll(/```ic10\r?\n([\s\S]*?)```/g)].map(m => m[1].replace(/\r/g, '').trim());
-  assert.equal(listings.length, 2);
+  assert.equal(listings.length, 3);
+  assert.equal(listings[2], 'loop:\nyield\nl r0 d0 Progress\ns db Setting r0\nj loop');
   for (const [index, entry] of baseline.entries()) {
     const buffer = await fs.readFile(path.join(root, 'assets/downloads', entry.file));
     assert.equal(createHash('sha256').update(buffer).digest('hex'), entry.sha256, entry.file);

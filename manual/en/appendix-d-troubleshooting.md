@@ -4,14 +4,14 @@
   "slug": "troubleshooting",
   "number": "D",
   "title": "Troubleshooting and field reference",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-12-12",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "kind": "appendix",
   "sourceFolios": [
-    90,
-    91,
-    92,
-    93
+    93,
+    94,
+    95,
+    96
   ]
 }
 ---
@@ -40,7 +40,9 @@ Use these tables when an observation or protective action does not match what yo
 | Category 5 but no local surge | Local `Progress`, station condition and surge position on the map | A surge can miss the site. Continue monitoring; category alone does not locate it. |
 | Wind drops but the station stays red | Local `Mode` and `Progress` | This can be a lull inside the core. Do not use the wind drop alone to confirm departure. |
 | Glass is damaged behind a shutter | Which side the shutter protects, whether it fully closed and previous damage | Put protection on the exposed side and repair the pane. See [Section 5.2](base-protection.html#5-2-windows-and-shutters). |
-| Turbine has stopped producing | `Activate`, wind, pressure, wiring and condition | Verify the shutdown command and supply conditions before re-enabling. Use [Section 6.1](power-trading.html#6-1-wind-generation). |
+| Turbine enabled but no output | Turbine `Progress` and `Time`, wind, pressure, wiring and condition | A queued restart waits for braking and cooldown. Check `PowerGeneration` after startup. Wind turbines do not generate during haze. |
+| Turbine damaged after stop command | Rotor motion and local wind | The rotor takes time to brake. Set `Activate` to 0 earlier on the next approach. |
+| Orbital array generating but no surface power or data | Pylon tooltip, haze and weather at the ground pylon | Use surface reserves. Leave both pylons on. If the link stays suspended after the sky clears, check pairing, cables and supply. |
 | Solar output is low after weather improves | Daylight, remaining haze, orientation and damage | Check actual output before adding loads. Nightfall can delay recovery. |
 | Suit wear continues during outdoor work | Equipment type, world and local exposure | Reach shelter; inspect suit, helmet and jetpack separately. See [Appendix B](equipment-vulnerability.html). |
 

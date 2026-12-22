@@ -4,12 +4,11 @@ Chapter 1 uses the released manual's folios 6–10. There are no image assets on
 those pages. Table 1.1 is generated as a semantic HTML table, with all cells and
 headers in the chapter source. Callout labels are in `manual/en/site.json`.
 
-No baked-in figure text exceptions exist in Chapter 1. No old proof HTML, PDFs,
-game asset bundles, shader source, or mod repository history is copied into this repository.
-The PDF is linked to its existing GitHub release attachment.
+No baked-in figure text exceptions exist in Chapter 1. The web edition links to
+the approved print PDF in `assets/downloads/`.
 
-The chapter inventory below covers the 27 numbered figures selected for the web
-edition, rather than copying the print renderer's complete artwork directory.
+The web edition includes 28 numbered figures, two front-panel diagrams and
+the unnumbered turbine timing strip.
 
 Prose was reconciled against the released `book.json` folios, using the chapter
 draft for semantic structure. `source-baseline.json` records hashes of both inputs.
@@ -65,7 +64,8 @@ over editorial corrections or manually reviewed label placements.
 | 4.5 | Cartridge (Tracker) | UI diagram with live field labels |
 | 4.6 | Route cut off by a front | Diagram with live labels and flowing note |
 | 5.1–5.2 | Shelter and window types | Shelter image and equipment drawings with live captions/labels |
-| 6.1–6.3 | Turbines, power curves and solar panels | Equipment drawings and vector chart with live labels |
+| 6.1–6.4 | Turbines, power curves, solar panels and orbital microwave transmission | Equipment drawings and vector diagrams with live labels |
+| Chapter 6 timing strip | Turbine shutdown and restart on Europa | Vector diagram with live labels and a caption |
 
 Dense equipment meshes and map geometry are rasterized after removing diagram text;
 simpler linework stays SVG. Captions, callouts, diagram labels and table cells are

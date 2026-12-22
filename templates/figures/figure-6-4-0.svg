@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 568 339" aria-hidden="true" focusable="false">
+
+
+  <defs>
+    <clipPath id="panel"><rect width="266" height="292"></rect></clipPath>
+    <g id="terrain" fill="none">
+      <path d="M-4 236 Q132 208 270 236 V296 H-4Z" fill="#e5e0d6"></path>
+      <g stroke="#808080" stroke-width=".55">
+        <path d="M-4 247 Q33 256 66 247 T127 237 Q146 238 182 246 T270 239"></path>
+        <path d="M-4 260 C38 268 59 261 87 256 S143 248 171 257 S236 261 270 252"></path>
+        <path d="M-4 272 C16 274 42 285 83 274 S139 263 180 272 S229 278 270 264"></path>
+        <path d="M-4 283 C40 295 58 294 100 283 S159 281 191 287 S248 280 270 277"></path>
+        <path d="M75 294 Q113 279 168 295 M227 295 Q241 289 272 286"></path>
+      </g>
+      <path d="M-4 236 Q132 208 270 236" stroke="#14120f" stroke-width="1.25"></path>
+    </g>
+    <path id="front" d="M275 146 C169 150 45 176 26 228 C11 270 113 278 275 297Z"></path>
+    <rect id="ground-pylon" x="115" y="241" width="16" height="16" fill="#123a7a"></rect>
+    <g id="pair-labels">
+      <g fill="#123a7a">
+        <rect x="115" y="37" width="16" height="16"></rect>
+      </g>
+      <path d="M134 45H146 M134 249H146" stroke="#123a7a" stroke-width="1"></path>
+
+
+    </g>
+    <rect id="border" width="266" height="292" stroke="#14120f" stroke-width="1" fill="none"></rect>
+  </defs>
+  <rect width="568" height="408" fill="#f5efe2"></rect>
+  <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#14120f">
+    <g transform="translate(16 39)">
+
+      <g clip-path="url(#panel)">
+        <use xlink:href="#terrain"></use>
+        <path d="M123 55V240" stroke="#123a7a" stroke-dasharray="5 5" stroke-width="2"></path>
+
+        <rect x="148" y="240" width="95" height="18" fill="#e5e0d6"></rect>
+        <use xlink:href="#ground-pylon"></use>
+        <use xlink:href="#pair-labels"></use>
+      </g>
+      <use xlink:href="#border"></use>
+    </g>
+    <g transform="translate(286 39)">
+
+      <g clip-path="url(#panel)">
+        <use xlink:href="#terrain"></use>
+        <!-- The two passes retain 88% coverage over the terrain and veil the pylon by 50%. -->
+        <use xlink:href="#front" fill="#cdcbc4" fill-opacity=".76"></use>
+        <use xlink:href="#ground-pylon"></use>
+        <use xlink:href="#front" fill="#cdcbc4" fill-opacity=".5"></use>
+        <path d="M275 146 C169 150 45 176 26 228 C11 270 113 278 275 297" stroke="#65635e" stroke-width=".8" fill="none"></path>
+        <path d="M123 55V158" stroke="#123a7a" stroke-dasharray="5 5" stroke-width="2"></path>
+        <path d="M116 162L130 176 M130 162L116 176" stroke="#b63a3d" stroke-width="3.2"></path>
+
+
+        <rect x="148" y="240" width="95" height="18" fill="#d0cec6"></rect>
+        <use xlink:href="#pair-labels"></use>
+      </g>
+      <use xlink:href="#border"></use>
+    </g>
+    </g></svg>

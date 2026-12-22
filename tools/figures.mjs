@@ -35,7 +35,8 @@ export async function loadFigures(root, language, site) {
         const copy = panel.labels[label.id];
         if (typeof copy !== 'string') throw Error(`Missing ${language} label ${panel.art}/${label.id}`);
         const style = `left:${label.x}%;top:${label.y}%;width:${label.width}%;font-size:clamp(11px, ${label.fontSize}cqw, 15px);font-weight:${label.weight};--rotation:${label.rotation}deg`;
-        return `<div class="diagram-label" data-label="${escape(label.id)}" style="${style}">${labelText(copy)}</div>`;
+        const ink = /^#[0-9a-f]{6}$/i.test(label.color) ? ';color:' + label.color : '';
+        return `<div class="diagram-label" data-label="${escape(label.id)}" style="${style}${ink}">${labelText(copy)}</div>`;
       }).join('');
       const legend = panel.legend ? `<ul class="chart-legend">${panel.legend.map(item => `<li><span class="legend-line ${item.dashed ? 'dashed' : ''}" aria-hidden="true"></span>${labelText(item.text)}</li>`).join('')}</ul>` : '';
       const copy = `${panel.title ? `<p class="caption panel-title">${labelText(panel.title)}</p>` : ''}${panel.description ? `<p class="panel-description">${labelText(panel.description)}</p>` : ''}`;

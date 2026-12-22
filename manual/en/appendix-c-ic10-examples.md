@@ -4,16 +4,17 @@
   "slug": "ic10-examples",
   "number": "C",
   "title": "IC10 procedures and examples",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-12-12",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "kind": "appendix",
   "sourceFolios": [
-    84,
-    85,
     86,
     87,
     88,
-    89
+    89,
+    90,
+    91,
+    92
   ]
 }
 ---
@@ -222,3 +223,25 @@ After loss of a receiver or transmitter, restore the link. The program waits for
 Check every assigned device and output. Test loss of input, loss of output power and recovery. A working IC housing does not show whether a remote station is operating, so check the station separately ([Section 3.3](forecasting.html#3-3-remote-weather-stations)).
 
 Each listing fits within the IC10 limit of 128 lines. Keep arrival-estimation programs separate from these circuits.
+
+### Check turbine controls {#check-turbine-controls}
+
+Test in safe wind with the rotor turning. Supply life support from a separate source. Assign `d0` to the turbine.
+
+The program copies turbine `Progress` to the IC housing's `Setting` field. Use a Logic Writer to change `Activate` and a Logic Reader to read `Time`. The display can lag by one IC update.
+
+```ic10
+loop:
+yield
+l r0 d0 Progress
+s db Setting r0
+j loop
+```
+
+1. Confirm that `Setting` reads 0 and the turbine generates power.
+2. Set `Activate` to 0. Output stops immediately. During braking, `Setting` reads 1 and `Time` counts down.
+3. When `Setting` reads 2, the rotor has stopped. `Time` now shows the remaining cooldown.
+4. If wind remains safe, set `Activate` to 1 during cooldown. `Setting` stays at 2.
+5. When cooldown ends, `Setting` changes to 4 as the turbine starts. It returns to 0 when startup ends.
+
+To check the parked state, repeat the test with `Activate` at 0 throughout cooldown. Confirm that `Setting` reads 3 and `Time` reads 0. When wind is safe, set `Activate` to 1 to restart.

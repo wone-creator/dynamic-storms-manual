@@ -640,8 +640,8 @@
     ]
   },
   "figure-6-2": {
-    "title": "Figure 6.2. Power output and wind speed",
-    "caption": "Europa reference curves on the same power scale: 1 kW maximum for the small turbine and 10 kW for the large turbine. Hatched regions show wind speeds that cause damage.",
+    "title": "Figure 6.2. Output and wind speed on Europa",
+    "caption": "Steady output during a front. Hatching marks the wind speeds that damage each turbine while the core covers the site.",
     "panels": [
       {
         "art": "figure-6-2-0",
@@ -663,10 +663,14 @@
           "label-14": "[[=33]]",
           "label-15": "[[=38]]",
           "label-16": "Local wind speed on Europa (m/s)",
-          "label-17": "Large: 10 kW maximum",
-          "label-18": "Small: 1 kW maximum",
-          "label-19": "Large damage: above 30",
-          "label-20": "Small damage: above 33"
+          "label-17": "[[=10 kW]] at [[=20 m/s]]",
+          "label-18": "[[=1 kW]] at [[=15 m/s]]",
+          "label-19": "[[=4 kW]]",
+          "label-20": "[[=400 W]]",
+          "label-21": "Large: [[=10 kW]] peak",
+          "label-22": "Small: [[=1 kW]] peak",
+          "label-23": "Large above [[=30 m/s]]",
+          "label-24": "Small above [[=33 m/s]]"
         }
       }
     ]
@@ -724,6 +728,58 @@
           "label-11": "Front panel",
           "label-12": "Simplified view",
           "label-13": "Power switch"
+        }
+      }
+    ]
+  },
+  "turbine-timing": {
+    "title": "Large turbine on Europa, steady wind at [[=20 m/s]].",
+    "caption": "Restart requested at [[=30 s]]. Startup runs from [[=120]] to [[=160 s]].",
+    "panels": [
+      {
+        "art": "turbine-timing-0",
+        "labels": {
+          "label-0": "[[=1]] Braking",
+          "label-1": "[[=2]] Cooldown",
+          "label-2": "[[=4]] Starting",
+          "label-3": "[[=0]]",
+          "label-4": "[[=30]]",
+          "label-5": "[[=60]]",
+          "label-6": "[[=120]]",
+          "label-7": "[[=160]]",
+          "label-8": "[[=Progress]]",
+          "label-9": "[[=Activate]]",
+          "label-10": "Rotor speed",
+          "label-11": "Output",
+          "label-12": "Time (s)",
+          "label-13": "[[=0]]",
+          "label-14": "[[=1]]",
+          "label-15": "Full",
+          "label-16": "[[=0]]",
+          "label-17": "[[=10 kW]]",
+          "label-18": "[[=0]]",
+          "label-19": "Restart requested",
+          "label-20": "[[=0]] Running"
+        }
+      }
+    ]
+  },
+  "figure-6-4": {
+    "title": "Figure 6.4. Microwave transmission from low orbit",
+    "caption": "A front over the ground pylon suspends power and data. The pylons stay paired. Not to scale.",
+    "panels": [
+      {
+        "art": "figure-6-4-0",
+        "labels": {
+          "label-0": "[[=A]] Clear over the ground pylon",
+          "label-1": "Orbital pylon",
+          "label-2": "Ground pylon",
+          "label-3": "Power and data",
+          "label-4": "[[=B]] Front over the ground pylon",
+          "label-5": "Orbital pylon",
+          "label-6": "Ground pylon",
+          "label-7": "Link suspended",
+          "label-8": "Front"
         }
       }
     ]

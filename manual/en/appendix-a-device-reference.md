@@ -4,20 +4,20 @@
   "slug": "device-reference",
   "number": "A",
   "title": "Device fields, states and units",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-11-29",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "kind": "appendix",
   "sourceFolios": [
-    74,
-    75,
     76,
     77,
-    78
+    78,
+    79,
+    80
   ]
 }
 ---
 
-This appendix lists the logic fields used in [Chapter 3](forecasting.html) and beacon tracking details from [Chapter 4](outdoor-work.html). A Weather Station reports conditions at its own location. A Rocket Scanner fitted with a Rocket Weather Scanner Head reports the next forecast event.
+This appendix lists weather and turbine logic fields, indicator colors, connections and beacon tracking details. A Weather Station reports conditions at its own location. A Rocket Scanner fitted with a Rocket Weather Scanner Head reports the next forecast event.
 
 ## A.1 Weather Station {#a-1-weather-station}
 
@@ -93,9 +93,20 @@ Other `Color` values: Gray 1, Orange 3, White 6, Black 7, Brown 8, Khaki 9.
 - RX inputs `TX1–TX6` select transmitters. They are not channels.
 - To read a remote station, select the Weather Station on the logic device. The TX and RX have no weather fields.
 - The radio link carries station readings to the base only. It cannot write to the station.
-- Turbine `Activate`: 0 shuts down the turbine; 1 enables it.
-- The upright turbine has separate power and data ports. Keep the logic and generation cables separate.
-- A Weather Station used for turbine control must be near the turbines and connected to the reader by data cable or radio link.
+- Use a nearby Weather Station to monitor wind. Connect it by data cable or weather radio.
+- Both turbine sizes have separate power and data ports. On the small turbine, the ports are on opposite sides.
+- Connect the power port to the generation circuit and the data port to the logic network. Keep the networks separate.
+
+### Wind turbine controls {#wind-turbine-controls}
+
+| Turbine field | Access | Meaning |
+| --- | --- | --- |
+| `Activate` | Read/write | 0 requests shutdown. 1 requests operation, including a queued restart. |
+| `Progress` | Read | 0 running, 1 braking, 2 cooldown, 3 parked, 4 starting. |
+| `Time` | Read | Simulation seconds left in this phase, rounded up. Zero when running or parked. |
+| `PowerGeneration` | Read | Actual output in watts. |
+
+Turbine `Progress` reports rotor state. Weather Station `Progress` reports the local phase of the front. During cooldown, `Activate` can read 1 while output is zero. The turbine starts when the countdown ends.
 
 ## A.5 Beacon tracking {#a-5-beacon-tracking}
 

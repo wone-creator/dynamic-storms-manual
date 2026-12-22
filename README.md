@@ -1,13 +1,14 @@
 # Weather Field Manual — Dynamic Storms
 
 [Read the manual online](https://wone-creator.github.io/dynamic-storms-manual/)
-· [Download the v1.0.1 PDF](https://github.com/wone-creator/dynamic-storms-manual/releases/download/v1.0.1/Dynamic-Storms-Weather-Field-Manual-v1.0.1.pdf)
+· [Download the v1.0.3 PDF](assets/downloads/Dynamic-Storms-Weather-Field-Manual-v1.0.3.pdf)
 · [Dynamic Storms on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3845916445)
 
 This repository contains the English web edition with Chapters 1–6
-and Appendices A–D, with 27 numbered figures, two front-panel diagrams and three downloadable IC10 examples. It keeps
+and Appendices A–D, with 28 numbered figures, a turbine timing strip,
+two front-panel diagrams and three downloadable IC10 examples. It keeps
 the manual's typography and paper palette while allowing the text to reflow on
-phones. The online and print editions cover Dynamic Storms 1.0.1.
+phones. The web and print editions in this repository cover Dynamic Storms 1.0.3.
 
 ## Build from a clean clone
 
@@ -50,10 +51,9 @@ Previous/Next chapter and appendix links follow the reading order in each locale
 `site.json`. Section and figure cross-references now use web anchors. The complete
 PDF remains available as a separate download.
 
-Appendix C uses the approved brief-alert IC10 example and supplies the three-station
-arrival script as a download. The 1.0.1 PDF and in-game manual now use the same
-brief-alert listing. Chapter 5 also clarifies damage while the player is away or underground.
-The web edition includes the same PDF for offline use. See `docs/release-1.0.1-sync.md`.
+Chapter 6 covers turbine output, shutdown and restart, solar power in low orbit,
+and microwave link outages. Appendix C includes a short IC10 exercise for testing
+turbine controls. See the [1.0.3 synchronization notes](docs/release-1.0.3-sync.md).
 
 ## Browser checks
 

@@ -4,8 +4,8 @@
   "slug": "forecasting",
   "number": "3",
   "title": "Forecasting, observation and tracking",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-11-29",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "kind": "chapter",
   "sourceFolios": [
     23,
@@ -368,6 +368,8 @@ After a front leaves your base, it can still cover other parts of the surveyed a
 ## 3.6 Weather satellite {#3-6-weather-satellite}
 
 A weather satellite gives you two kinds of information. It tracks the current weather event across the whole surveyed area: where the front is, how it is moving and which locations it covers. It also forecasts the next event, with its type, category, expected start, duration and direction of travel. Together, these give you warning before a front is visible or reaches a Weather Station. Weather Stations then confirm the conditions that actually reach your base and observation sites.
+
+From an orbital station, you can watch a front cross the planet. For forecasts and weather map data, use a weather satellite fitted with a Rocket Weather Scanner Head.
 
 ::: figure figure-3-8
 

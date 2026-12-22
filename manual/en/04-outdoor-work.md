@@ -4,8 +4,8 @@
   "slug": "outdoor-work",
   "number": "4",
   "title": "Outdoor work and travel",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-11-29",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "kind": "chapter",
   "sourceFolios": [
     47,
@@ -201,7 +201,7 @@ An overhang, single wall or roof alone is not a completed room. [Chapter 5](base
 
 Choose a supply that suits the site: local generation, transported charged batteries or a pylon connection. Allow stored power for life support, the beacon and necessary monitoring during a prolonged interruption.
 
-Solar output can fall, turbines may need shutdown, and superstorm surges can break pylon cable spans. A cable connection to the main base does not replace local reserves. [Chapter 6](power-trading.html) covers generation, shutdown controls and backup supplies.
+A superstorm surge can break a suspended cable span. Even a category 1 front over the ground pylon suspends a microwave link. Check the shelter's own reserves before you leave the base ([Chapter 6](power-trading.html)).
 
 ### Underground refuge {#underground-refuge}
 

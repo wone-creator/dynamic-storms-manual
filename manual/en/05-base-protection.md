@@ -4,8 +4,8 @@
   "slug": "base-protection",
   "number": "5",
   "title": "Base protection, equipment and recovery",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-12-12",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "kind": "chapter",
   "sourceFolios": [
     60,
@@ -113,7 +113,7 @@ Switch off the first group manually or with IC10 automation, and confirm that ea
 | Silos | Shelter them. |
 | Ordinary solar panels, including tracking panels | Protect the installation from exposure. Switching off does not protect the panels. |
 | Rotatable radiators | Close them. Power-off alone does not provide protection. |
-| Wind turbines | Shut down before local wind reaches the damage speed ([Table 6.1](power-trading.html#table-6-1-turbine-wind-speeds-m-s)). |
+| Wind turbines | Set `Activate` to 0 early. Allow up to 30 s for a small turbine or 60 s for a large turbine to stop before unsafe wind ([Table 6.1](power-trading.html#table-6-1-turbine-wind-speeds-m-s)). |
 | Loose equipment and supplies | Move them into sheltered storage. |
 
 [Appendix B](equipment-vulnerability.html) lists the storm vulnerability of each item.
@@ -133,6 +133,7 @@ Complete these tasks while you can still work outside safely, and leave enough t
 - **Inspect** the enclosure and repair damaged windows.
 - **Close** exterior shutters.
 - **Move** loose equipment and supplies into storage.
+- **Set** turbine `Activate` to 0 early. Confirm that the rotors have stopped.
 - **Switch** off exposed machines that are protected when off ([Table 5.1](#table-5-1-protective-actions-for-exposed-equipment)).
 - **Close** rotatable radiators. If needed, prepare other cooling.
 - **Confirm** that life support can continue with exposed equipment switched off.

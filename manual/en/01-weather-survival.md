@@ -4,8 +4,8 @@
   "slug": "weather-survival",
   "number": 1,
   "title": "Weather survival and the SECURE method",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-11-29",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "sourceFolios": [
     6,
     7,
@@ -30,7 +30,7 @@ Weather threats include:
 
 - **Temperature changes.** Storms raise or lower the outside temperature, adding load to your suit and to your base’s heating and cooling.
 
-- **Lost power.** Storms block sunlight and can force you to shut down wind turbines.
+- **Lost power.** Storms reduce surface sunlight and can force you to stop turbines. Fronts and haze also suspend microwave links to orbit.
 
 - **Damage.** Strong storms break exposed windows and equipment, including the systems that keep your base habitable.
 

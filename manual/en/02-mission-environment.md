@@ -4,8 +4,8 @@
   "slug": "mission-environment",
   "number": 2,
   "title": "The mission environment and its weather",
-  "sourceVersion": "1.0.1",
-  "revision": "2026-11-29",
+  "sourceVersion": "1.0.3",
+  "revision": "2026-12-22",
   "sourceFolios": [
     11,
     12,
@@ -151,7 +151,7 @@ To assess current wind, use a valid Weather Station reading. Do not use [Table 2
 
 Visibility limits outdoor work separately from wind. The distance that you can navigate depends on weather, light, terrain and route markers.
 
-Visibility also controls solar power generation. Low visibility decreases solar generation or stops it. No single visibility distance applies to each category on every world.
+Low visibility can reduce or stop solar generation at the surface. Fronts do not shade orbital panels ([Section 6.2](power-trading.html#6-2-solar-generation)). Visibility varies by world and category.
 
 #### Temperature and pressure {#temperature-and-pressure}
 
@@ -184,7 +184,7 @@ The solid line shows a clear-weather reference. The dashed line shows a typical 
 
 Haze is a low-visibility event without storm wind. It occurs on Mars, Europa, Vulcan and Venus. Haze has no leading edge, core or trailing edge.
 
-Low visibility can hide routes. Haze decreases solar generation and can stop it fully when the haze is fully developed. Haze has no storm wind, so wind generation cannot replace the lost solar power.
+Low visibility can hide routes. Haze suspends all microwave links to orbit as soon as it begins. Surface panels can still generate during the fades. At full haze, exposed surface panels produce no power. Wind turbines produce no power throughout haze.
 
 - Before extended outdoor work in haze, check stored power and supplies.
 - Keep a reliable way to find your shelter.
